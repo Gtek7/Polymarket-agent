@@ -1,3 +1,6 @@
+STATE_FILE = Path("/app/data/agent_state.json")
+# and in the logging setup:
+logging.FileHandler("/app/data/agent.log")
 """
 Polymarket Autonomous Trading Agent
 - Research-based probability estimation
