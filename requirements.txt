@@ -1,0 +1,4 @@
+claude-agent-sdk
+aiohttp
+py-clob-client
+python-dotenv
